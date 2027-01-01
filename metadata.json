@@ -1,0 +1,6 @@
+{
+  "name": "Shrihati Premier League (SPL) Season 1",
+  "description": "Official tournament registration, auction schedule, ₹50 UPI verification, and admin management platform for Shrihati Premier League Season 1.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
